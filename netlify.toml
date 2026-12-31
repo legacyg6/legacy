@@ -1,0 +1,5 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# Plain HTML/CSS/JS site: there is no build command, the files are published as they are.
+[build]
+  publish = "big-project-main/big-project-main"
