@@ -12,9 +12,28 @@
 
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="#top" aria-label="The Tech Gs home">
-        <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
-        <span class="brand-name">The Tech Gs</span>
+      <a class="brand" href="#top" aria-label="MIKEM home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true" focusable="false">
+            <defs>
+              <linearGradient id="mkBgHeader" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#14213a"/>
+                <stop offset="1" stop-color="#0b1220"/>
+              </linearGradient>
+              <linearGradient id="mkLineHeader" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#5eead4"/>
+                <stop offset="1" stop-color="#0d9488"/>
+              </linearGradient>
+            </defs>
+            <rect width="48" height="48" rx="12" fill="url(#mkBgHeader)"/>
+            <rect x="1.5" y="1.5" width="45" height="45" rx="10.5" fill="none" stroke="#14b8a6" stroke-opacity="0.5" stroke-width="1.5"/>
+            <path d="M14 34V18l10 10 10-10v16" fill="none" stroke="url(#mkLineHeader)" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="14" cy="34" r="2.4" fill="#99f6e4"/>
+            <circle cx="24" cy="28" r="2.4" fill="#99f6e4"/>
+            <circle cx="34" cy="34" r="2.4" fill="#99f6e4"/>
+          </svg>
+        </span>
+        <span class="brand-name">MIKEM</span>
       </a>
       <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">
         <span class="nav-toggle-bar"></span>
@@ -58,12 +77,10 @@
     <section class="section" id="team">
       <div class="wrap">
         <p class="eyebrow">The team</p>
-        <h2>Who is on the team</h2>
-        <p class="section-lead">Each person has a main skill. We work together, so you get the full picture.</p>
+        <p class="section-lead">Each person has a main skill. We work together to solve all your problems.</p>
 
         <figure class="team-photo">
           <img src="images/team.jpg" alt="People from our team working at their desks in the office" width="1600" height="1067" loading="lazy">
-          <figcaption>Our team at work.</figcaption>
         </figure>
 
         <div class="cards">
@@ -136,7 +153,6 @@
     <section class="section section-alt" id="gallery" aria-label="What we do in pictures">
       <div class="wrap">
         <p class="eyebrow">In pictures</p>
-        <h2>What we do, in real pictures</h2>
         <p class="section-lead">Swipe or use the arrows to see examples of the work our team does.</p>
 
         <div class="slider" id="slider" role="region" aria-roledescription="carousel" aria-label="Pictures of our work">
@@ -281,20 +297,80 @@
           <p class="section-lead">Send us a short message about what you need. We will reply and tell you who can help.</p>
         </div>
         <div class="contact-card">
-          <p class="contact-label">Email</p>
-          <a class="contact-link" href="mailto:hello@example.com">hello@example.com</a>
-          <p class="contact-label">Phone</p>
-          <a class="contact-link" href="tel:+10000000000">+1 000 000 0000</a>
-          <a class="btn btn-primary btn-block" href="mailto:hello@example.com?subject=IT%20help%20request">Send a message</a>
+          <p class="contact-label">Email:</p>
+          <a class="contact-link" href="mailto:info@mikem.com">info@mikem.com</a>
+          <p class="contact-label">Phone:</p>
+          <a class="contact-link" href="tel:+233000000000">+233 XX XXX XXXX</a>
+          <a class="btn btn-primary btn-block" href="mailto:info@mikem.com?subject=IT%20help%20request">Send a message</a>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <p>Our IT Team &mdash; security, software, data, information, network and support.</p>
-      <p class="footer-note">Replace the contact details with your own.</p>
+    <div class="wrap footer-grid">
+      <div class="footer-col footer-about">
+        <a class="footer-brand" href="#top" aria-label="MIKEM home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true" focusable="false">
+              <defs>
+                <linearGradient id="mkBgFooter" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#14213a"/>
+                  <stop offset="1" stop-color="#0b1220"/>
+                </linearGradient>
+                <linearGradient id="mkLineFooter" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#5eead4"/>
+                  <stop offset="1" stop-color="#0d9488"/>
+                </linearGradient>
+              </defs>
+              <rect width="48" height="48" rx="12" fill="url(#mkBgFooter)"/>
+              <rect x="1.5" y="1.5" width="45" height="45" rx="10.5" fill="none" stroke="#14b8a6" stroke-opacity="0.5" stroke-width="1.5"/>
+              <path d="M14 34V18l10 10 10-10v16" fill="none" stroke="url(#mkLineFooter)" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="14" cy="34" r="2.4" fill="#99f6e4"/>
+              <circle cx="24" cy="28" r="2.4" fill="#99f6e4"/>
+              <circle cx="34" cy="34" r="2.4" fill="#99f6e4"/>
+            </svg>
+          </span>
+          <span class="brand-name">MIKEM</span>
+        </a>
+        <p>Providing innovative IT solutions that help businesses operate smarter, grow faster and stay connected.</p>
+      </div>
+      <div class="footer-col">
+        <h3 class="footer-title">Quick Links</h3>
+        <ul class="footer-list">
+          <li><a href="#top">Home</a></li>
+          <li><a href="#team">About Us</a></li>
+          <li><a href="#services">Our Services</a></li>
+          <li><a href="#gallery">Our Projects</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3 class="footer-title">Our Services</h3>
+        <ul class="footer-list">
+          <li><a href="#services">Website Development</a></li>
+          <li><a href="#services">Software Development</a></li>
+          <li><a href="#services">IT Consulting</a></li>
+          <li><a href="#services">Networking</a></li>
+          <li><a href="#services">Cybersecurity</a></li>
+          <li><a href="#services">Technical Support</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3 class="footer-title">Follow Us</h3>
+        <ul class="footer-list">
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">TikTok</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>&copy; 2027 MIKEM. All Rights Reserved.</p>
+      <ul class="footer-legal">
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms &amp; Conditions</a></li>
+      </ul>
     </div>
   </footer>
 
